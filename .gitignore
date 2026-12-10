@@ -1,0 +1,20 @@
+# IDE and Jupyter cache
+.idea/
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Training outputs & weights
+runs/
+*.pt
+*.onnx
+
+# Raw media & dataset labels (keep data.yaml files!)
+*.jpg
+*.jpeg
+*.png
+*dataset*/**/labels/
+*dataset*/**/images/
+carton detection prototype/v5/**/labels/
+carton detection prototype/v5/**/images/
+Japan delivery prototype/images/
+Japan delivery prototype/database/
