@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['coffee day', 'siri seeds']
+
+roboflow:
+  workspace: thinkrun-project
+  project: cartons_trial
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/thinkrun-project/cartons_trial/dataset/3
